@@ -77,3 +77,12 @@ Every element recomputes independently from retained bytes, so each one can be v
 ## Licence
 
 Apache 2.0. Copyright (c) 2026 AlgoVoi (chopmob-cloud).
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-A2A-Artifact`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Artifact): content-addressed refs for A2A task outputs
+- [`AlgoVoi-A2A-Card`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Card): content-addressed refs for A2A AgentCards
+- [`algovoi-rfc9421-a2a`](https://github.com/chopmob-cloud/algovoi-rfc9421-a2a): A2A per-message signing over the RFC 9421 signer and verifier
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
